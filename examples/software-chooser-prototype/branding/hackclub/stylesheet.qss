@@ -1,21 +1,109 @@
 #mainApp {
-    background-color: #10131A;
+    background-color: #17171D;
+    color: #FFF6EB;
+}
+
+QWidget {
+    font-family: "Phantom Sans";
+    color: #FFF6EB;
 }
 
 #sidebarApp {
-    background-color: #191E29;
+    background-color: #1F1F27;
+}
+
+QLineEdit, QComboBox, QSpinBox, QDateEdit, QTimeEdit {
+    background-color: #1F1F27;
+    color: #FFF6EB;
+    border: none;
+    border-radius: 9999px;
+    padding: 8px 12px;
+    selection-background-color: #EC3750;
+    selection-color: #FFFFFF;
+}
+
+QTextEdit, QPlainTextEdit {
+    background-color: #1F1F27;
+    color: #FFF6EB;
+    border: none;
+    border-radius: 16px;
+    padding: 8px 12px;
+    selection-background-color: #EC3750;
+    selection-color: #FFFFFF;
 }
 
 QPushButton {
-    border-radius: 6px;
-    padding: 6px 12px;
+    border: none;
+    border-radius: 9999px;
+    padding: 8px 16px;
+    color: #FFF6EB;
+    background-color: #2A2A33;
 }
 
-QPushButton:default {
+QPushButton#view-button-next {
     background-color: #EC3750;
     color: #FFFFFF;
 }
 
-QPushButton:default:hover {
-    background-color: #FF4962;
+QPushButton:hover {
+    background-color: #EC3750;
+}
+
+QPushButton#view-button-next:hover {
+    background-color: #BE1E3A;
+}
+
+QPushButton:disabled {
+    background-color: #1F1F27;
+    color: rgba(255, 246, 235, 0.55);
+}
+
+QPushButton:focus,
+QLineEdit:focus,
+QComboBox:focus,
+QSpinBox:focus,
+QDateEdit:focus,
+QTimeEdit:focus,
+QTextEdit:focus,
+QPlainTextEdit:focus {
+    border: 2px solid #FF8C37;
+}
+
+QTreeView, QListView, QTableView {
+    background-color: #1F1F27;
+    color: #FFF6EB;
+    border: none;
+    alternate-background-color: #2A2A33;
+    selection-background-color: #2A2A33;
+    selection-color: #FFF6EB;
+}
+
+QProgressBar {
+    background-color: #1F1F27;
+    color: #FFF6EB;
+    border: none;
+    border-radius: 9999px;
+    text-align: center;
+}
+
+QProgressBar::chunk {
+    background-color: #EC3750;
+    border-radius: 9999px;
+}
+
+QTabWidget::pane {
+    border: none;
+}
+
+QTabBar::tab {
+    background-color: #1F1F27;
+    color: #FFF6EB;
+    border: none;
+    border-radius: 16px;
+    padding: 8px 14px;
+}
+
+QTabBar::tab:selected {
+    background-color: #2A2A33;
+    color: #FF5C72;
 }
