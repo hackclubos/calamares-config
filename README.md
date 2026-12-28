@@ -1,6 +1,4 @@
-# calamares-config
-
-config :D
+configiguritai
 
 ## Calamares configuration prototypes
 
@@ -24,3 +22,5 @@ a local stylesheet because browser components cannot style Qt widgets.
 The native preview uses Calamares' dummy package backend and does not run
 partitioning or target-system installation jobs. Keep it that way for UI
 testing; do not ship it as an installer.
+
+#### !NOT AFFILIATED WITH HACKCLUB!
