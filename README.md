@@ -1,0 +1,2 @@
+# calamares-config
+config :D
