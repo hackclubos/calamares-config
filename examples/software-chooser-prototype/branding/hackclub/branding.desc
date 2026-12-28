@@ -16,7 +16,7 @@ strings:
     donateUrl: ""
 
 style:
-    SidebarBackground: "#10131A"
-    SidebarText: "#D5DCE8"
-    SidebarTextCurrent: "#FFFFFF"
-    SidebarBackgroundCurrent: "#EC3750"
+    SidebarBackground: "#1F1F27"
+    SidebarText: "#FFF6EB"
+    SidebarTextCurrent: "#FF5C72"
+    SidebarBackgroundCurrent: "#2A2A33"

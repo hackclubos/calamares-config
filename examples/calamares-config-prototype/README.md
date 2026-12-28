@@ -49,3 +49,15 @@ backend for UI testing; it only logs the selected packages.
 
 See the repository's [TESTING.md](../../TESTING.md) for a safe VM smoke-test
 procedure.
+
+## Visual direction
+
+The native Qt preview maps Hack Club's dark background/surface/text colors,
+red actions, orange keyboard-focus treatment, rounded inputs, and active
+navigation onto Calamares' existing Qt widgets. Hack Club's web components do
+not apply to Qt widgets, and QSS cannot reproduce their shadow-DOM internals
+or change Calamares' page layout. See
+[design.hackclub.com/tokens](https://design.hackclub.com/tokens/) for the
+source tokens.
+The stylesheet requests Phantom Sans without bundling it; Qt uses its normal
+font fallback if that family is not installed on the live image.
