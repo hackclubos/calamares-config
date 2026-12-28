@@ -1,0 +1,21 @@
+#mainApp {
+    background-color: #10131A;
+}
+
+#sidebarApp {
+    background-color: #191E29;
+}
+
+QPushButton {
+    border-radius: 6px;
+    padding: 6px 12px;
+}
+
+QPushButton:default {
+    background-color: #EC3750;
+    color: #FFFFFF;
+}
+
+QPushButton:default:hover {
+    background-color: #FF4962;
+}

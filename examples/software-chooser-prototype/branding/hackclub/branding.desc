@@ -1,0 +1,22 @@
+---
+componentName: hackclub
+
+strings:
+    productName: "Hack Club Linux (working title)"
+    shortProductName: "Hack Club"
+    version: "Prototype"
+    shortVersion: "Prototype"
+    versionedName: "Hack Club Linux (working title)"
+    shortVersionedName: "Hack Club Linux"
+    bootloaderEntryName: "Hack Club Linux"
+    productUrl: ""
+    supportUrl: ""
+    knownIssuesUrl: ""
+    releaseNotesUrl: ""
+    donateUrl: ""
+
+style:
+    SidebarBackground: "#10131A"
+    SidebarText: "#D5DCE8"
+    SidebarTextCurrent: "#FFFFFF"
+    SidebarBackgroundCurrent: "#EC3750"
